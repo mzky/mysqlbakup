@@ -1,6 +1,6 @@
 module mysqlbakup/example
 
-go 1.14
+go 1.26
 
 require (
 	github.com/go-sql-driver/mysql v1.5.0 // indirect
@@ -9,6 +9,6 @@ require (
 )
 
 replace (
-	github.com/mzky/mysqlbakup/common =>  ../common
 	github.com/mzky/mysqlbakup => ../
+	github.com/mzky/mysqlbakup/common => ../common
 )
